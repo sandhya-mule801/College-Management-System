@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Student List</h2>
+
+<a href="/students/add/" class="add-btn">➕ Add Student</a>
+
+<table style="width:100%; border-collapse: collapse;" border="1">
+<tr>
+    <th>Name</th>
+    <th>Roll No</th>
+    <th>Course</th>
+    <th>Action</th>
+</tr>
+
+{% for s in students %}
+<tr>
+    <td>{{ s.name }}</td>
+    <td>{{ s.roll_no }}</td>
+    <td>{{ s.course }}</td>
+    <td>
+        <a href="/students/{{ s.id }}/">View Details</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
