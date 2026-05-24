@@ -107,6 +107,16 @@ http://127.0.0.1:8000/
 * View Results
 
 ---
+## Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Admin Panel
+![Django Admin Panel](screenshots/admin-panel.png)
 
 ## Author
 
