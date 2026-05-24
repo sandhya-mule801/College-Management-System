@@ -117,7 +117,7 @@ http://127.0.0.1:8000/
 
 ### Admin Panel
 ![Django Admin Panel](screenshots/admin-panel.png)
-
+---
 ## Author
 
 Sandhya Mule
