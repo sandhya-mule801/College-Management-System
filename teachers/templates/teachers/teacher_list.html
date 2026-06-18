@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Teacher List</h2>
+
+<a href="/teachers/add/" class="add-btn">➕ Add Teacher</a>
+</a>
+
+<table border="1" width="100%">
+<tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>Phone</th>
+    <th>Salary</th>
+</tr>
+
+{% for t in teachers %}
+<tr>
+    <td>{{ t.name }}</td>
+    <td>{{ t.subject }}</td>
+    <td>{{ t.phone }}</td>
+     <td>{{ t.salary }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

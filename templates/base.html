@@ -1,0 +1,279 @@
+<!-- {% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Management</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+        }
+
+        .header{
+            background: url("{% static 'images/college.jpg' %}") no-repeat center;
+            background-size: cover;
+            padding:40px;
+            color:white;
+            text-align:center;
+            font-size:26px;
+        }
+
+        .menu{
+            background:#34495e;
+            padding:12px;
+            text-align:center;
+        }
+
+        .menu a{
+            color:white;
+            margin:0 15px;
+            text-decoration:none;
+            font-weight:bold;
+            padding:8px 15px;
+            background:#1abc9c;
+            border-radius:5px;
+        }
+
+        .content{
+            padding:20px;
+        }
+
+        table{
+            width:100%;
+            border-collapse: collapse; 
+            background:white;
+        }
+
+        th{
+            background:#2980b9;
+            color:white;
+            /* padding:10px; */
+            border:1px solid #ccc;
+            padding:8px;
+        }
+
+        td{
+            padding:8px;
+            text-align:center;
+            border:1px solid #ccc;
+        
+    
+        }
+        tr:hover{
+          background:#f1f1f1;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            width:400px;
+            margin:auto;
+            box-shadow:0 0 10px gray;
+        }
+
+        h2{
+            text-align:center;
+            color:#2c3e50;
+        }
+        .btn{
+             background:#27ae60;
+             color:white;
+             padding:10px 20px;
+             border:none;
+             border-radius:5px;
+             cursor:pointer;
+        }
+
+        .btn:hover{
+             background:#2ecc71;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="header" >
+    <h1>College Management System</h1>
+</div>
+
+<div class="menu">
+    <a href="/dashboard/">Home</a>
+    <a href="/students/">Students</a>
+    <a href="/teachers/">Teachers</a>
+    <a href="/attendance/">Attendance</a>
+    <a href="/results/">Results</a>
+    <a href="/logout/">Logout</a>
+</div>
+
+
+</body>
+</html> -->
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Management</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+        }
+
+        /* ===== HEADER ===== */
+        .header{
+            background: url("{% static 'images/college.jpg' %}") no-repeat center;
+            background-size: cover;
+            padding:50px;
+            color:white;
+            text-align:center;
+        }
+
+        .header h1{
+            margin:0;
+            font-size:36px;
+            text-shadow:2px 2px 5px black;
+        }
+
+        .header p{
+            font-size:16px;
+            margin-top:10px;
+            text-shadow:1px 1px 3px black;
+        }
+
+        /* ===== MENU ===== */
+        .menu{
+            background:#2c3e50;
+            padding:12px;
+            text-align:center;
+        }
+
+        .menu a{
+            color:white;
+            margin:0 10px;
+            text-decoration:none;
+            font-weight:bold;
+            padding:8px 15px;
+            background:#1abc9c;
+            border-radius:5px;
+            transition:0.3s;
+        }
+
+        .menu a:hover{
+            background:#16a085;
+        }
+
+        /* ===== CONTENT ===== */
+        .content{
+            padding:20px;
+            min-height:400px;
+        }
+
+        /* ===== TABLE STYLE ===== */
+        table{
+            width:100%;
+            border-collapse: collapse;
+            background:white;
+        }
+
+        th{
+            background:#2980b9;
+            color:white;
+            padding:10px;
+            border:1px solid #ccc;
+        }
+
+        td{
+            padding:8px;
+            text-align:center;
+            border:1px solid #ccc;
+        }
+
+        tr:nth-child(even){
+            background:#f2f2f2;
+        }
+
+        tr:hover{
+            background:#dff9fb;
+        }
+
+        /* ===== FORM ===== */
+        form{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            width:400px;
+            margin:auto;
+            box-shadow:0 0 10px #aaa;
+        }
+
+        input, select{
+            width:95%;
+            padding:8px;
+            margin:5px 0;
+        }
+
+        button{
+            background:#27ae60;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#2ecc71;
+        }
+
+        h2{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:10px;
+            position:fixed;
+            bottom:0;
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header">
+    <h1>College Management System</h1>
+    <p>Manage Students, Teachers, Results, Attendance & Fees</p>
+</div>
+
+<!-- ===== MENU ===== -->
+<div class="menu">
+    <a href="/dashboard/">🏠 Home</a>
+    <a href="/students/">👩‍🎓 Students</a>
+    <a href="/teachers/">👩‍🏫 Teachers</a>
+    <a href="/attendance/">📅 Attendance</a>
+    <a href="/results/">📊 Results</a>
+    <a href="/logout/">🚪 Logout</a>
+</div>
+
+<!-- ===== CONTENT ===== -->
+<div class="content">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+    © 2026 College Management System 
+</div>
+
+</body>
+</html>

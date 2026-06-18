@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Add Result</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <select name="student">
+        {% for s in students %}
+        <option value="{{ s.id }}">{{ s.name }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <input type="text" name="subject" placeholder="Subject"><br><br>
+    <input type="number" name="marks" placeholder="Marks"><br><br>
+    <input type="text" name="grade" placeholder="Grade"><br><br>
+
+    <button type="submit">Save</button>
+</form>
+{% endblock %}

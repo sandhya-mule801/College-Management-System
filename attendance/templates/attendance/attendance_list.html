@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Attendance List</h2>
+
+<a href="/attendance/add/" class="add-btn">➕ Add Attendance</a>
+</a>
+
+<table border="1" width="100%">
+<tr>
+    <th>Student</th>
+    <th>Date</th>
+    <th>Status</th>
+</tr>
+
+{% for a in records %}
+<tr>
+    <td>{{ a.student.name }}</td>
+    <td>{{ a.date }}</td>
+    <td>{{ a.status }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

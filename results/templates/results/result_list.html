@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Students Result</h2>
+
+<form method="get">
+    <input type="text" name="q" placeholder="Search by Name or Roll No">
+    <button type="submit">Search</button>
+</form>
+
+<br>
+
+<a href="/results/add/">➕ Add Result</a>
+<br><br>
+
+<table border="1" width="100%">
+<tr>
+    <th>Student Name</th>
+    <th>Action</th>
+</tr>
+
+{% for s in students %}
+<tr>
+    <td>{{ s.name }}</td>
+    <td>
+        <a href="/results/{{ s.id }}/">View Result</a>
+    </td>
+</tr>
+{% empty %}
+<tr>
+    <td colspan="2">No student found</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
